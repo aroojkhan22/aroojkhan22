@@ -1,9 +1,9 @@
 # Hi, I'm Arooj Khan 👋
 
-🖥️ Frontend Developer  
+🖥️ Full Stack Developer  
 📊 Data Scientist  
 🤖 ML & AI Enthusiast  
-🚀 Building Modern Web Apps  
+🚀 Building Modern Website & Apps  
 
 ---
 
